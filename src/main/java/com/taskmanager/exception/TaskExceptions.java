@@ -123,7 +123,9 @@ public final class TaskExceptions {
          */
         public ValidationException(String field, String message) {
             super(message);
+            
             this.field = field;
+            System.out.println(field);
         }
 
         /**
