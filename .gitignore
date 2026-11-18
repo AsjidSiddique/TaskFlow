@@ -1,0 +1,11 @@
+target/
+Output/
+JRE/
+*.exe
+*.jar
+attachments/
+tasks.txt.tmp
+tasks.txt.bak
+nbproject/private/
+index.html - Shortcut.lnk
+apidocs/
