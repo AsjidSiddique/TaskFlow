@@ -1,0 +1,326 @@
+# TaskFlow data file (key=value). One [task] block per task.
+# You may edit it by hand while the program is closed.
+
+[task]
+id=1
+title=Finish database lab report
+description=**Chapter 3** is left:\n- ER diagram\n- Normalisation steps\n- ^^Conclusion^^ paragraph
+status=IN_PROGRESS
+category=Study
+due_date=2026-11-18
+due_time=09:30
+attachments=
+created=2026-11-12T10:15:00
+updated=2026-11-12T12:15:00
+
+[task]
+id=2
+title=Submit assignment on Java GUI
+description=__Deadline today.__ Upload the zip on the portal and check the **file size**.
+status=PENDING
+category=Study
+due_date=2026-11-18
+due_time=14:00
+attachments=
+created=2026-11-13T09:00:00
+updated=2026-11-13T11:00:00
+
+[task]
+id=3
+title=Team meeting with project group
+description=Agenda:\n- Show **TaskFlow** demo\n- Divide the report parts\n- ~~Book room~~ (room is booked)
+status=PENDING
+category=Work
+due_date=2026-11-18
+due_time=17:30
+attachments=
+created=2026-11-14T16:20:00
+updated=2026-11-14T18:20:00
+
+[task]
+id=4
+title=Call the bank about the card
+description=Ask about the **new debit card** and the monthly fee.
+status=PENDING
+category=Finance
+due_date=2026-11-18
+due_time=11:00
+attachments=
+created=2026-11-15T12:00:00
+updated=2026-11-15T14:00:00
+
+[task]
+id=5
+title=Take medicine and evening walk
+description=Walk **30 minutes** after dinner.
+status=IN_PROGRESS
+category=Health
+due_date=2026-11-18
+due_time=21:30
+attachments=
+created=2026-11-16T20:10:00
+updated=2026-11-16T22:10:00
+
+[task]
+id=6
+title=Buy groceries for the week
+description=- Milk\n- Eggs\n- Rice\n- ^^Fruits^^\n- ~~Bread~~
+status=PENDING
+category=Shopping
+due_date=2026-11-19
+due_time=18:30
+attachments=
+created=2026-11-16T18:00:00
+updated=2026-11-16T20:00:00
+
+[task]
+id=7
+title=Prepare presentation slides
+description=Make **10 slides**, keep text __short__ and add one demo screenshot.
+status=IN_PROGRESS
+category=Work
+due_date=2026-11-19
+due_time=10:00
+attachments=
+created=2026-11-15T09:45:00
+updated=2026-11-15T11:45:00
+
+[task]
+id=8
+title=Dentist appointment
+description=Clinic near the main market. Bring the **old report**.
+status=PENDING
+category=Health
+due_date=2026-11-20
+due_time=15:30
+attachments=
+created=2026-11-11T11:30:00
+updated=2026-11-11T13:30:00
+
+[task]
+id=9
+title=Pay electricity bill
+description=Due date is __Friday__. Pay online and save the receipt.
+status=PENDING
+category=Finance
+due_date=2026-11-20
+due_time=
+attachments=
+created=2026-11-10T08:00:00
+updated=2026-11-10T10:00:00
+
+[task]
+id=10
+title=Study for operating systems quiz
+description=Topics:\n- Scheduling\n- **Deadlocks**\n- Memory paging
+status=PENDING
+category=Study
+due_date=2026-11-21
+due_time=19:00
+attachments=
+created=2026-11-14T21:00:00
+updated=2026-11-14T23:00:00
+
+[task]
+id=11
+title=Gym leg day
+description=Squats, lunges and **calf raises**. Drink water!
+status=PENDING
+category=Gym
+due_date=2026-11-21
+due_time=06:30
+attachments=
+created=2026-11-17T22:00:00
+updated=2026-11-18T00:00:00
+
+[task]
+id=12
+title=Plan weekend trip to Murree
+description=Check the weather, book a ^^hotel^^ and share the budget.
+status=PENDING
+category=Travel
+due_date=2026-11-23
+due_time=
+attachments=
+created=2026-11-13T13:40:00
+updated=2026-11-13T15:40:00
+
+[task]
+id=13
+title=Clean the room and wash clothes
+description=- Laundry\n- Dust the shelves\n- Change the bed sheet
+status=PENDING
+category=Home
+due_date=2026-11-24
+due_time=16:00
+attachments=
+created=2026-11-16T15:05:00
+updated=2026-11-16T17:05:00
+
+[task]
+id=14
+title=Write blog post about JavaFX
+description=Idea: how to build a **dark theme** with CSS. Add 3 screenshots.
+status=PENDING
+category=Ideas
+due_date=2026-12-02
+due_time=
+attachments=
+created=2026-11-09T19:30:00
+updated=2026-11-09T21:30:00
+
+[task]
+id=15
+title=Read research paper on AI
+description=Summarise the **main idea** in 5 lines.
+status=PENDING
+category=Study
+due_date=
+due_time=
+attachments=
+created=2026-11-08T23:10:00
+updated=2026-11-09T01:10:00
+
+[task]
+id=16
+title=Buy a birthday gift for Ali
+description=Budget about __2000__ rupees. ^^Something useful.^^
+status=PENDING
+category=Personal
+due_date=
+due_time=
+attachments=
+created=2026-11-12T17:25:00
+updated=2026-11-12T19:25:00
+
+[task]
+id=17
+title=Fix the printer in the office
+description=Paper jam on tray 2. Ask the IT team.
+status=IN_PROGRESS
+category=Office
+due_date=
+due_time=
+attachments=
+created=2026-11-14T09:10:00
+updated=2026-11-14T11:10:00
+
+[task]
+id=18
+title=Send project proposal to supervisor
+description=Email was due **yesterday**. Attach the proposal PDF and send it now!
+status=PENDING
+category=Work
+due_date=2026-11-17
+due_time=12:00
+attachments=
+created=2026-11-10T10:00:00
+updated=2026-11-10T12:00:00
+
+[task]
+id=19
+title=Return library books
+description=Both books are late. Pay the small fine at the desk.
+status=PENDING
+category=Study
+due_date=2026-11-15
+due_time=
+attachments=
+created=2026-11-06T09:20:00
+updated=2026-11-06T11:20:00
+
+[task]
+id=20
+title=Renew internet package
+description=The package ended. Call the provider.
+status=IN_PROGRESS
+category=Home
+due_date=2026-11-16
+due_time=20:00
+attachments=
+created=2026-11-09T18:45:00
+updated=2026-11-09T20:45:00
+
+[task]
+id=21
+title=Complete Maths homework
+description=Chapters 5 and 6 are **done** and checked.
+status=COMPLETED
+category=Study
+due_date=2026-11-17
+due_time=08:30
+attachments=
+created=2026-11-11T07:50:00
+updated=2026-11-11T09:50:00
+
+[task]
+id=22
+title=Install JDK and NetBeans
+description=JDK **21** and NetBeans installed, Maven works.
+status=COMPLETED
+category=Office
+due_date=2026-11-13
+due_time=
+attachments=
+created=2026-11-03T14:00:00
+updated=2026-11-03T16:00:00
+
+[task]
+id=23
+title=Weekly report sent
+description=Report sent to the supervisor on time. ~~Second copy~~ not needed.
+status=COMPLETED
+category=Work
+due_date=2026-11-14
+due_time=16:45
+attachments=
+created=2026-11-07T15:30:00
+updated=2026-11-07T17:30:00
+
+[task]
+id=24
+title=Buy a new notebook
+description=Bought a ^^blue^^ notebook for lab notes.
+status=COMPLETED
+category=Shopping
+due_date=2026-11-12
+due_time=
+attachments=
+created=2026-11-05T11:11:00
+updated=2026-11-05T13:11:00
+
+[task]
+id=25
+title=Morning jog
+description=Ran **3 km** in the park.
+status=COMPLETED
+category=Health
+due_date=2026-11-18
+due_time=06:00
+attachments=
+created=2026-11-17T05:30:00
+updated=2026-11-17T07:30:00
+
+[task]
+id=26
+title=Book bus tickets for Eid
+description=Tickets booked, seat numbers saved.
+status=COMPLETED
+category=Travel
+due_date=2026-11-10
+due_time=
+attachments=
+created=2026-11-02T10:10:00
+updated=2026-11-02T12:10:00
+
+[task]
+id=27
+title=Late night coding practice
+description=Solve 5 problems on arrays. __Quiet time.__
+status=PENDING
+category=General
+due_date=2026-11-19
+due_time=23:30
+attachments=
+created=2026-11-16T22:45:00
+updated=2026-11-17T00:45:00
