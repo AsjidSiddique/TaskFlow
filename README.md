@@ -80,21 +80,7 @@ Run the installer and launch **TaskFlow** from the Start menu or desktop shortcu
 
 ---
 
-## 📸 Screenshots
 
-<!-- EDIT: add your screenshots to docs/screenshots/ with these names (PNG, about 1200px wide). -->
-
-<div align="center">
-
-| Main window | Add task | Edit task |
-|:-:|:-:|:-:|
-| <img src="docs/screenshots/app.png" width="260" alt="Main window" /> | <img src="docs/screenshots/add.png" width="260" alt="Add task" /> | <img src="docs/screenshots/edit.png" width="260" alt="Edit task" /> |
-
-| Delete task | Category filter | Validation error |
-|:-:|:-:|:-:|
-| <img src="docs/screenshots/del.png" width="260" alt="Delete task" /> | <img src="docs/screenshots/filter.png" width="260" alt="Filter" /> | <img src="docs/screenshots/empty-title.png" width="260" alt="Title cannot be empty" /> |
-
-</div>
 
 ---
 
