@@ -210,13 +210,20 @@ public class TaskSaver {
         /**
          * Checks a title and a description.
          *
-         * @param title       the title, must not be null, blank or longer than 80 characters
+         * @param title       the title, must not be null, blank or longer than 80 characters;
+         *                    a title with only digits is allowed only together with a description
          * @param description the description, may be null but not longer than 2000 characters
          * @throws ValidationException when a rule is broken; the exception names the field
          */
         public static void validate(String title, String description) throws ValidationException {
             if (title == null || title.isBlank()) {
                 throw new ValidationException("title", "Title cannot be empty.");
+            }
+            boolean onlyNumbers = title.strip().matches("\\d+");
+            boolean hasDescription = description != null && !description.isBlank();
+            if (onlyNumbers && !hasDescription) {
+                throw new ValidationException("title",
+                        "Title cannot be only numbers. Add letters to the title or add a description.");
             }
             if (title.strip().length() > MAX_TITLE_LENGTH) {
                 throw new ValidationException("title",
